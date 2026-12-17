@@ -12,30 +12,12 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
     # ==================================================
     # 🔴 REGLA ESPECIAL FRONTINO
     # ==================================================
-    if cvs in ["GIRARDOTA", "FRONTINO", "SEGOVIA"]:
+    if cvs in ["GIRARDOTA", "FRONTINO","CAUCASIA" "SEGOVIA"]:
         if rol == "LIDER":
             return 0.50
         else:
             return 0.50
 
-
-    # ==================================================
-    # LA ESTRELLA
-    # ==================================================
-
-    if cvs == "LA ESTRELLA":
-
-        # Líder
-        if rol == "LIDER":
-            return 31728 / 1800
-
-        # Sara
-        elif "Sara" in nombre:
-            return 72 / 1800
-
-        # Yessica
-        elif "YESSICA" in nombre:
-            return 72 / 1800
 
  
     # ==================================================
@@ -51,6 +33,82 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
         # Daniel
         elif "DANIEL" in nombre:
             return 300 / 1500 
+
+    # ==================================================
+    # DABEIBA
+    # ==================================================
+
+    if cvs == "DABEIBA":
+
+        # Líder
+        if rol == "LIDER":
+            return 1960 / 2000
+
+        # Yeilisa Fernanda
+        elif "YEILISA" in nombre:
+            return 40 / 2000
+
+    # ==================================================
+    # EL BAGRE
+    # ==================================================
+
+    if cvs == "EL BAGRE":
+
+        # Líder
+        if rol == "LIDER":
+            return 1240 / 4000
+
+        # Liliana
+        elif "LILIANA" in nombre:
+            return 1860 / 4000
+
+        # Darly
+        elif "DARLY" in nombre:
+            return 900 / 4000
+
+    # ==================================================
+    # LA ESTRELLA
+    # ==================================================
+
+    if cvs == "LA ESTRELLA":
+
+        # Líder
+        if rol == "LIDER":
+            return 1224 / 1800
+
+        # Daniel
+        elif "DANIEL" in nombre:
+            return 72 / 1800
+
+        # Julieth
+        elif "JULIETH" in nombre:
+            return 288 / 1800
+
+        # Yessica
+        elif "YESSICA" in nombre:
+            return 216 / 1800
+
+    # ==================================================
+    # METRO EST. SAN ANTONIO
+    # ==================================================
+
+    if cvs == "METRO EST. SAN ANTONIO":
+
+        # Líder
+        if rol == "LIDER":
+            return 840 / 2500
+
+        # ANDREA
+        elif "ANDREA" in nombre:
+            return 1500 / 2500
+
+        # Daniel
+        elif "DANIEL" in nombre:
+            return 120 / 2500
+
+        # Yuliana
+        elif "YULIANA" in nombre:
+            return 40 / 2500
 
 
     # ==================================================
