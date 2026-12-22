@@ -640,7 +640,7 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 840 / 2500
+            return 808 / 2500
 
         # ANDREA
         elif "ANDREA" in nombre:
@@ -648,13 +648,33 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Daniel
         elif "DANIEL" in nombre:
-            return 120 / 2500
+            return 154 / 2500
 
         # Yuliana
         elif "YULIANA" in nombre:
-            return 40 / 2500
+            return 38 / 2500
 
+    # ==================================================
+    # BELLO
+    # ==================================================
 
+    if cvs == "BELLO":
+
+        # Líder
+        if rol == "LIDER":
+            return 808 / 4000
+
+        # Cristian
+        elif "CRISTIAN" in nombre:
+            return 1500 / 4000
+
+        # Luz
+        elif "LUZ" in nombre:
+            return 1500 / 4000
+
+        # Julieth
+        elif "JULIETH" in nombre:
+            return 192 / 4000
 
     # ==================================================
     # 🔴 REGLAS NORMALES
