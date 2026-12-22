@@ -56,16 +56,15 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 1240 / 4000
+            return 1231 / 4000
 
         # Liliana
         elif "LILIANA" in nombre:
-            return 1860 / 4000
+            return 1846 / 4000
 
         # Darly
         elif "DARLY" in nombre:
-            return 900 / 4000
-
+            return 923 / 4000
     # ==================================================
     # LA ESTRELLA
     # ==================================================
@@ -74,19 +73,19 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 1224 / 1800
+            return 902 / 1800
 
-        # Daniel
-        elif "DANIEL" in nombre:
-            return 72 / 1800
+        # Yuliana
+        elif "YULIANA" in nombre:
+            return 484 / 1800
 
         # Julieth
         elif "JULIETH" in nombre:
-            return 288 / 1800
+            return 207 / 1800
 
         # Yessica
         elif "YESSICA" in nombre:
-            return 216 / 1800
+            return 207 / 1800
 
     # ==================================================
     # METRO EST. SAN ANTONIO

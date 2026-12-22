@@ -34,7 +34,7 @@ if not RUTA_LIQ.exists() or not RUTA_METAS.exists():
 # =============================
 st.markdown("""
 <div style="background-color:#E30613;padding:15px;border-radius:10px">
-<h1 style="color:white;text-align:center">📊 Dashboard Comercial detallado de ventas al 16, CVS PLUS al 15  – Encuestas al 14 y Accesorios pendiente</h1>
+<h1 style="color:white;text-align:center">📊 Dashboard Comercial detallado de ventas al 20, CVS PLUS y encuestas al 20 – Accesorios pendiente</h1>
 </div>
 """, unsafe_allow_html=True)
 
@@ -600,15 +600,15 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 1240 / 4000
+            return 1231 / 4000
 
         # Liliana
         elif "LILIANA" in nombre:
-            return 1860 / 4000
+            return 1846 / 4000
 
         # Darly
         elif "DARLY" in nombre:
-            return 900 / 4000
+            return 923 / 4000
 
     # ==================================================
     # LA ESTRELLA
@@ -618,19 +618,19 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 1224 / 1800
+            return 902 / 1800
 
-        # Daniel
-        elif "DANIEL" in nombre:
-            return 72 / 1800
+        # Yuliana
+        elif "YULIANA" in nombre:
+            return 484 / 1800
 
         # Julieth
         elif "JULIETH" in nombre:
-            return 288 / 1800
+            return 207 / 1800
 
         # Yessica
         elif "YESSICA" in nombre:
-            return 216 / 1800
+            return 207 / 1800
 
     # ==================================================
     # METRO EST. SAN ANTONIO
