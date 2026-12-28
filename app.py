@@ -34,7 +34,7 @@ if not RUTA_LIQ.exists() or not RUTA_METAS.exists():
 # =============================
 st.markdown("""
 <div style="background-color:#E30613;padding:15px;border-radius:10px">
-<h1 style="color:white;text-align:center">📊 Dashboard Comercial detallado de ventas al 20, CVS PLUS y encuestas al 20 – Accesorios pendiente</h1>
+<h1 style="color:white;text-align:center">📊 Dashboard Comercial detallado de ventas al 26, CVS PLUS y encuestas al 23 – Accesorios al 20</h1>
 </div>
 """, unsafe_allow_html=True)
 
@@ -556,7 +556,7 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
     # ==================================================
     # 🔴 REGLA ESPECIAL FRONTINO
     # ==================================================
-    if cvs in ["GIRARDOTA", "FRONTINO","CAUCASIA" "SEGOVIA"]:
+    if cvs in ["GIRARDOTA", "FRONTINO","CAUCASIA", "SEGOVIA"]:
         if rol == "LIDER":
             return 0.50
         else:
@@ -572,11 +572,15 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 1200 / 1500
+            return 1153 / 1500
 
         # Daniel
         elif "DANIEL" in nombre:
-            return 300 / 1500
+            return 289 / 1500 
+
+        # Yuliana
+        elif "YULIANA" in nombre:
+            return 58 / 1500 
 
     # ==================================================
     # DABEIBA
@@ -611,6 +615,7 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
             return 923 / 4000
 
     # ==================================================
+    # ==================================================
     # LA ESTRELLA
     # ==================================================
 
@@ -618,19 +623,19 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 902 / 1800
+            return 935 / 1800
 
         # Yuliana
         elif "YULIANA" in nombre:
-            return 484 / 1800
+            return 346 / 1800
 
         # Julieth
         elif "JULIETH" in nombre:
-            return 207 / 1800
+            return 346 / 1800
 
         # Yessica
         elif "YESSICA" in nombre:
-            return 207 / 1800
+            return 173 / 1800
 
     # ==================================================
     # METRO EST. SAN ANTONIO
@@ -640,19 +645,23 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 808 / 2500
+            return 215 / 2500
 
         # ANDREA
         elif "ANDREA" in nombre:
-            return 1500 / 2500
+            return 1981 / 2500
 
         # Daniel
         elif "DANIEL" in nombre:
-            return 154 / 2500
+            return 158 / 2500
 
         # Yuliana
         elif "YULIANA" in nombre:
-            return 38 / 2500
+            return 59 / 2500
+        
+        # Luz
+        elif "LUZ" in nombre:
+            return 96 / 2500
 
     # ==================================================
     # BELLO
@@ -675,6 +684,24 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
         # Julieth
         elif "JULIETH" in nombre:
             return 192 / 4000
+
+    # ==================================================
+    # ENVIGADO
+    # ==================================================
+
+    if cvs == "ENVIGADO":
+
+        # Líder
+        if rol == "LIDER":
+            return 1108 / 4800
+
+        # Luz
+        elif "LUZ" in nombre:
+            return 1846 / 4800
+
+        # Yessica
+        elif "YESSICA" in nombre:
+            return 1846 / 4800
 
     # ==================================================
     # 🔴 REGLAS NORMALES
